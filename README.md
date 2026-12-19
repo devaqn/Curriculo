@@ -35,7 +35,7 @@ python -m http.server 8000
 ## Identidade visual
 
 Mesma paleta do meu [perfil no GitHub](https://github.com/devaqn) e do
-[portfólio](https://portfoliodevaqn.netlify.app), de propósito: gradiente escuro
+[portfólio](https://devaqn.site), de propósito: gradiente escuro
 de `#0f0c29` a `#302b63`, acento violeta `#a78bfa`, e as fontes Space Grotesk e
 JetBrains Mono.
 
